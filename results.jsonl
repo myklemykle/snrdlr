@@ -4934,3 +4934,25 @@
 {"at":"2027-01-01T07:07:35.792Z","from":"github","url":"wss://relay.nostrmap.net","infoMs":306,"software":"strfry 1.1.2-150-ge96f967","connectMs":296,"subscribeMs":254,"outcome":"ok","deliveryMs":360}
 {"at":"2027-01-01T07:07:36.095Z","from":"github","url":"wss://nostr.stakey.net","infoMs":413,"software":"strfry 1.1.3","connectMs":412,"subscribeMs":84,"outcome":"ok","deliveryMs":190}
 {"at":"2027-01-01T07:07:37.019Z","from":"github","url":"wss://relay.routstr.com","infoMs":360,"software":"strfry 1.1.0-77-g6fe449f","connectMs":503,"subscribeMs":105,"outcome":"ok","deliveryMs":2052}
+{"at":"2027-01-01T19:57:57.964Z","from":"github","url":"wss://testr.nymble.world","infoMs":93,"software":"strfry 1.0.4","connectMs":35,"subscribeMs":13,"outcome":"ok","deliveryMs":118}
+{"at":"2027-01-01T19:57:58.200Z","from":"github","url":"wss://relay-dev.gulugulu.moe","infoMs":196,"software":"gulugulu-relay","connectMs":175,"subscribeMs":71,"outcome":"ok","deliveryMs":73}
+{"at":"2027-01-01T19:57:58.345Z","from":"github","url":"wss://relay.grigic.org","infoMs":80,"connectMs":344,"subscribeMs":110,"outcome":"ok","deliveryMs":121}
+{"at":"2027-01-01T19:57:59.058Z","from":"github","url":"wss://nostr.stakey.net","infoMs":498,"software":"strfry 1.1.3","connectMs":292,"subscribeMs":97,"outcome":"ok","deliveryMs":204}
+{"at":"2027-01-01T19:58:00.019Z","from":"github","url":"wss://relay.piazza.today","infoMs":636,"software":"ditto-relay 0.1.0","connectMs":356,"subscribeMs":505,"outcome":"ok","deliveryMs":174}
+{"at":"2027-01-01T19:58:00.034Z","from":"github","url":"wss://nos.lol","infoMs":309,"software":"strfry 1.1.3-21-gc1054ab-local","connectMs":328,"subscribeMs":102,"outcome":"ok","deliveryMs":232}
+{"at":"2027-01-01T19:58:00.270Z","from":"github","url":"wss://relay.agentry.com","infoMs":89,"software":"strfry 1.1.0-4-ge53d8de","connectMs":78,"subscribeMs":26,"outcome":"ok","deliveryMs":53}
+{"at":"2027-01-01T19:58:00.636Z","from":"github","url":"wss://relay.hackshed.dev","infoMs":55,"connectMs":143,"subscribeMs":30,"outcome":"ok","deliveryMs":134}
+{"at":"2027-01-01T19:58:01.009Z","from":"github","url":"wss://nostr.mom","infoMs":309,"software":"strfry 1.1.3-23-g7339de7-local","connectMs":309,"subscribeMs":100,"outcome":"ok","deliveryMs":255}
+{"at":"2027-01-01T19:58:01.392Z","from":"github","url":"wss://relay.primal.net","infoMs":163,"software":"strfry 1.1.3","connectMs":365,"subscribeMs":114,"outcome":"ok","deliveryMs":110}
+{"at":"2027-01-01T19:58:01.933Z","from":"github","url":"wss://relay.nostr.net","infoMs":150,"software":"strfry 1.1.4-151-g1d71b84","connectMs":453,"subscribeMs":111,"outcome":"ok","deliveryMs":205}
+{"at":"2027-01-01T19:58:01.947Z","from":"github","url":"wss://offchain.pub","infoMs":120,"software":"strfry 1.1.3","connectMs":104,"subscribeMs":32,"outcome":"ok","deliveryMs":295}
+{"at":"2027-01-01T19:58:02.211Z","from":"github","url":"wss://snrdlr-relay.snrdlr.workers.dev","infoMs":72,"software":"snrdlr","connectMs":151,"subscribeMs":24,"outcome":"ok","deliveryMs":27}
+{"at":"2027-01-01T19:58:02.634Z","from":"github","url":"wss://relay.nostr.blockhenge.com","infoMs":20,"software":"strfry v1-6fe449f","connectMs":12,"subscribeMs":7,"outcome":"ok","deliveryMs":644}
+{"at":"2027-01-01T19:58:02.957Z","from":"github","url":"wss://nostr.red5d.dev","infoMs":97,"connectMs":140,"subscribeMs":30,"outcome":"not-delivered"}
+{"at":"2027-01-01T19:58:04.111Z","from":"github","url":"wss://nostr.rblb.it","infoMs":551,"software":"strfry 1.1.0-77-g6fe449f","connectMs":298,"subscribeMs":93,"outcome":"ok","deliveryMs":209}
+{"at":"2027-01-01T19:58:05.075Z","from":"github","url":"wss://relay.routstr.com","infoMs":330,"software":"strfry 1.1.0-77-g6fe449f","connectMs":305,"subscribeMs":100,"outcome":"ok","deliveryMs":225}
+{"at":"2027-01-01T19:58:06.733Z","from":"github","url":"wss://relay.nostrmap.net","infoMs":273,"software":"strfry 1.1.2-150-ge96f967","connectMs":256,"subscribeMs":3000,"outcome":"not-delivered"}
+{"at":"2027-01-01T19:58:07.457Z","from":"github","url":"wss://relay.snort.social","infoMs":1520,"software":"memlay 0.2.0","connectMs":1196,"subscribeMs":2053,"outcome":"not-delivered"}
+{"at":"2027-01-01T19:58:08.649Z","from":"github","url":"wss://nostr.christiansass.de","outcome":"unreachable","note":"connect EHOSTUNREACH 62.144.249.162:443"}
+{"at":"2027-01-01T19:58:10.674Z","from":"github","url":"wss://nostrcity-club.fly.dev","outcome":"unreachable","note":"Opening handshake has timed out"}
+{"at":"2027-01-01T19:58:11.285Z","from":"github","url":"wss://relay.degmods.com","infoMs":320,"software":"strfry v236-c0dec7c","connectMs":326,"subscribeMs":3000,"outcome":"not-delivered"}
